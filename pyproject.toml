@@ -16,7 +16,9 @@ dependencies = [
     "numpy==2.4.6",
     "ipykernel==7.4.0",
     "ucimlrepo==0.0.7",
-    "optuna==5.1.0"
+    "optuna==5.1.0",
+    "xgboost==3.4.1",
+    "imbalanced-learn==0.14.2"
 ]
 
 [tool.setuptools]
